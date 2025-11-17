@@ -1,1 +1,278 @@
-<h1>Halo Dunia</h1>
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Muzafar Ahmad-portofolio</title>
+        <meta name="description" content="portofolio pribadi - developer web, edit untuk ganti nama, foto, dan proyek." />
+
+        <!-- modern minimal CSS (edit warna pada :root) -->
+        <style>
+            :root{
+                --bg: #0f1724; /* deep navy */
+                --card: #0b1220;
+                --muted: #9aa4b2;
+                --accent: #4f46e5;
+                --glass: #4f46e5;
+                --radius: 14px;
+                --max-width: 1100px;
+                --fw-semi: 600;
+                --fw-medium: 500;
+            }
+            *{box-sizing:border-box}
+            html,body{height:100}
+            body{
+                margin:0;
+                font-family:inter, ui-sans-serif, system-ui, -apple-system, "segoe UI" roboto, "helvetica neue", Arial;
+                background:linear-gradient(180deg,var(--bg), #071126 120%);
+                color:#e6eef8;
+                -webkit-font-smoothing:antialiased;
+                -moz-osx-font-smoothing:grayscale;
+                line-height:1,45;
+            }
+            .container{max-width:var(--max-width);margin:0 auto;padding:40px 20px}
+
+            /* header */
+            header{display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:14px;background:transparent}
+            .brand{display:flex;align-items:center;gap:12px}
+            .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg, var(--accent),#06b6d4);display:flex;align-items:center;
+            justify-content:center;font-weight:700;color:white}
+            nav{display:flex;gap:16px;align-items:center}
+            nav a{color:var(--muted);text-decoration:none;font-weight:500}
+            .cta{padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;text-decoration:none;
+            font-weight:600}
+
+            /* hero */
+            .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;margin-top:28px}
+            .card{background:linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));padding:26px;border-radius:var(--radius);
+            box-shadow:0 6px 30px rgba(2,6,23,0.06);}
+            h1{font-size:30px;margin:0}
+            .lead{color:var(--muted);margin:12px 0 20px}
+            .cta-row{display:flex;gap:12px}
+
+            /* profile card */
+            .profile{display:flex;flex-direction:column;gap:14px;align-items:center;text-align:center}
+            .avatar{width:140px;height:140px;border-radius:18px;background:linear-gradient(135deg,#1f2937,#111827);display:flex;align-items:center;
+            justify-content:center;font-weight:700;font-size:40px}
+            .meta{color:var(--muted);font-size:14px}
+
+            /* sections */
+            section{margin-top:28px}
+            .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+            .skills{display:flex;flex-direction:column;gap:12px}
+            .skill{display:flex;flex-direction:column;gap:6px}
+            .bar{height:10px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden}
+            .bar >i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#06b6d4)}
+
+            /* project */
+            .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+            .project{display:flex;flex-direction:column;gap:8px;padding:16px;border-radius:12px;background:var(--card)}
+            .project .thumb{height:120px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));
+            display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+            /* contact */
+            .contact-grid{display:grid;grid-template-columns:1fr 360px;gap:18px}
+            form input, form textarea{width:100%;padding:12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.06);
+            color:inherit}
+            .btn-send{padding:12px 14px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#06b6d4);color:white;font-weight:600}
+
+            footer{margin:40px 0 60px;color:var(--muted);text-align:center}
+
+            /* responsive */
+            @media (max-width:980px){
+                .hero{grid-template-columns:1fr;margin-top:18px}
+                .projects{grid-template-columns:1fr}
+                .grid-3{grid-template-columns:1fr}
+                nav{display:none}
+            }
+
+            @media (max-width:560px){
+                .container{padding:20px}
+                h1{font-size:28px}
+                .avatar{width:120px;height:120px}
+            }
+        </style>
+    </head>
+</html> 
+<body>
+    <div class="conatiner">
+        <header>
+            <div class="brand">
+                <div class="logo">MA</div>
+                <div>
+                    <div style="font-weight:700">Muzafar Ahmad</div>
+                    <div style="font-size:12px;color:var(--muted)">Frontend Develover, Freelance</div>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact">Hire Me</a>
+            </nav>
+        </header>
+
+        <!--HERO-->
+        <main class="hero">
+            <div clas="card">
+                <h1>Halo, saya <span style="color:white">Muzafar Ahmad</span></h1>
+                <p class="lead">saya membuat website modern, responsive, dan mudah dikelola. spesialis HTML,CSS,JavaScript &amp; Flask (Python).</p>
+                <div class="cta-row">
+                    <a class="cta" href="#projects">Lihat Proyek</a>
+                    <a style="padding:10px 12px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.06);text-decoration:none;
+                    color:white" href="mailto:ahmadmuzafar117@gmail.com">Hubungi Via Email</a>
+                </div>
+
+                <section id="about">
+                    <h3 style="margin-top:22px">Tentang Saya</h3>
+                    <p class="meta">saya seorang developer web yang sedang aktif menerima proyek freelance. Saya suka membangun antarmuka yang
+                        bersih dan mudah digunakan. Saat ini saya fokus pada pembuatan landing page, company profile, dan toko sederhana.
+                    </p>
+                </section>
+            </div>
+
+            <aside class="card profile">
+                <div class="avatar">MA</div>
+                <div style="font-weight:700">Muzafar Ahmad</div>
+                <div class="meta">Frontend Develover, Indonesia</div>
+                <div style="display:flex;gap:8px;margin-top:8px">
+                    <a class="cta" href="#contact">Pesan Sekarang</a>
+                    <a style="padding:10px 12px;border-radius:12px;background:transparent;border:1px solid rgba(255,255,255,0.06);text-decoration:
+                    none;color:white" href="#projects">portofolio</a>
+                </div>
+            </aside>
+        </main>
+
+        <!--skills-->
+        <section id="skills">
+            <div class="card">
+                <h3>KEAHLIAN</h3>
+                <div class="grid-3" style="margin-top:12px">
+                    <div>
+                        <h4 style="margin:0 0 8px">FRONTEND</h4>
+                        <div class="skills">
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>Html & Css</small><small>90%</small></div>
+                            <div class="bar"><i style="width:90%"></i></div></div>
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>JavaScript</small><small>70%</small></div>
+                            <div class="bar"><i style="width:70%"></i></div></div>
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>Responsive Design</small><small>85%</small></div>
+                            <div class="bar"><i style="width:85%"></i></div></div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 style="margin:0 0 8px">BACKEND & TOOLS</h4>
+                    <div class="skills">
+                        <div class="skill"><div style="display:flex;justify-content:space-between"><small>Flask(Python)</small><small>50%</small></div>
+                            <div class="bar"><i style="width:50%"></i></div></div>
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>Git & Github</small><small>65%</small></div>
+                            <div class="bar"><i style="width:65%"></i></div></div>
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>Vs Code</small><small>80%</small></div>
+                            <div class="bar"><i style="width:80%"></i></div></div>
+                    </div>
+                </div>
+                <div>
+                <h4 style="margin:0 0 8px">LAIN NYA</h4>
+                    <div class="skills">
+                        <div class="skill"><div style="display:flex;justify-content:space-between"><small>Canva/Desain</small><small>60%</small></div>
+                            <div class="bar"><i style="width:60%"></i></div></div>
+                            <div class="skill"><div style="display:flex;justify-content:space-between"><small>Seo Dasar</small><small>50%</small></div>
+                            <div class="bar"><i style="width:50%"></i></div></div>
+              </div>
+            </div>
+           </div>
+         </div>
+        </section>
+
+<!--PROJECTS-->
+<section id="projects">
+    <div class="card">
+        <h3>Proyek Terpilih</h3>
+        <div class="projets" style="margin-top:6px">
+            <div class="project">
+                <div class="thumb">Landing Page-Product</div>
+                <div style="font-weight:700">Landing Page Produk</div>
+                <div class="meta">Landing Page Responsif+form kontak. Cocok untuk promosi produk kecil.</div>
+                <div style="display:flex;gap:8px;margin-top:8px"><a href="#" style="text-decoration:none;color:var(--muted)">Lihat</a><a href="#contact" style="text-decoration:none;color:var(--muted)">Pesan</a></div>
+            </div>
+        </div>
+
+        <div style="margin-top:12px;text-align:center;"><a href="#" style="padding:10px 14px;border-radius:10px;background:transparent;border:1px solid 
+        rgba(255,255,255,0.06);text-decoration:none;color:var(--muted)">Lihat Semua Proyek</a></div>
+    </div>
+</section>
+
+<!--CONTACT-->
+<section id="contact">
+    <div class="card contact-grid">
+        <div>
+            <h3>Kontak</h3>
+            <p class="meta">Mau Kerjasama? Isi from berikut atau hubungi langsung via whatspp/email.</p>
+
+            <p style="margin-top:10px"><strong>Email:</strong> <a href="mailto:ahmadmuzafar117@gmail.com" style="color:var(--accent);
+            text-decoration:none">ahmadmuzafar117@gmail.com</a></p>
+            <p><strong>Whatsapp:</strong> <a href="https://wa.me/6285894602645" style="color:var(--accent);text-decoration:none">
+                +62 858-9460-2645</a></p>
+
+                <div style="margin-top:14px">
+                    <h4>Harga Rekomendasi</h4>
+                    <ul style="color:var(--muted);padding-left:18px;margin:8px o">
+                        <li>Landing Page Sederhana: Rp 150.000</li>
+                        <li>Company Profile: Rp 300.000</li>
+                        <li>Toko Sederhana: Rp 500.000</li>
+                    </ul>
+                </div>
+        </div>
+
+        <form onsubmit="handleSubmit(event)">
+            <input type="text" id="name" placeholder="Nama Lengkap" required />
+            <input type="email" id="email" placeholder="Email" required />
+            <textarea id="message" placeholder="pesan/Brief proyek" rows="6" required></textarea>
+            <div style="display:flex;gap:8px;margin-top:8px"><button class="btn-send" type="submit">Kirim Pesan</button>
+            <a class="btn-send" href="mailto:ahmadmuzafar117@gmail.com">Email Langsung</a></div>
+        </form>
+    </div>
+</section>
+
+<footer>copyright <span id="year"></span>Muzafar Ahmad</footer>
+    </div>
+
+    <script>
+        // small JS untuk year, fake submit, dan smooth scroll
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function handleSubmit(e){
+    e.preventDefault();
+    const name = document.getElementById('name').value || 'Anonim';
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+
+    // subject dan body email
+    const subject = encodeURIComponent('Permintaan kerja dari ' + name);
+    const body = encodeURIComponent('Email: ' + email + '\n\nPesan:\n' + message);
+
+    // buka email app
+    window.location.href ='mailto:ahmadmuzafar117@gmail.com?subject=${subject}&body=${body}';
+}
+
+// smooth scroll for internal links
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+        const href = a.getAttribute('href');
+        if(href.length > 1){
+            e.preventDefault();
+            document.querySelector(href).scrollIntoView({behavior:'smooth', block:'start'});
+        }
+    });
+});
+    </script>
+    <!--
+    CARA PAKAI
+    1. simpan file ini sebagai 'index.html'.
+    2. buka di browser/edit teks (nama kamu, email@kamu.com, nomoa WA).
+    3. ganti inisial logo/avatar (ND/NK) menjadi nama atau upload gambar (ganti .avatar dengan <img>).
+    4. untuk deploy cepat: gunakan Github Pages,Netlify, atau Vercel(gratis)-->
+</body>
+</html>
